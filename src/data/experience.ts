@@ -7,7 +7,8 @@ export const experience: ExperienceEntry[] = [
   {
     role: "React Native Developer",
     company: "Code Brew Labs",
-    location: "Chandigarh, India",
+    location:
+      "Plot No. I-36, Sector 83, JLPL Industrial Area (Alpha IT City), Sahibzada Ajit Singh Nagar, Punjab 140306",
     period: "Oct 2022 – Present",
     summary:
       "Developing and optimizing cross-platform mobile applications for iOS and Android, working closely with product, design and QA teams.",
