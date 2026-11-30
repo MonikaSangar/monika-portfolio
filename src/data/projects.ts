@@ -7,19 +7,6 @@ import type { Project } from "@/types";
  */
 export const projects: Project[] = [
   {
-    id: "cricket-guru",
-    name: "Cricket Guru",
-    description:
-      "A React Native / Expo application with English and Arabic localization, RTL support, Firebase push notifications, and authentication with navigation.",
-    highlights: [
-      "English and Arabic localization",
-      "RTL layout support",
-      "Firebase push notifications",
-      "Authentication and navigation",
-    ],
-    tags: ["React Native", "Expo", "Localization", "RTL", "Firebase"],
-  },
-  {
     id: "vale-apps",
     name: "Vale Apps",
     description:
