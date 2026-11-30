@@ -39,7 +39,7 @@ export const aboutHighlights: HighlightItem[] = [
 ];
 
 /*
- * GitHub is still a placeholder. Replace it with the real profile URL.
+ * Contact details for the portfolio.
  */
 export const socialLinks: SocialLink[] = [
   {
@@ -56,8 +56,8 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: "GitHub",
-    href: "https://github.com/your-username",
+    href: "https://github.com/MonikaSangar",
     icon: "github",
-    display: "github.com/your-username",
+    display: "github.com/MonikaSangar",
   },
 ];
