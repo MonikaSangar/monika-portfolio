@@ -41,6 +41,7 @@ export const projects: Project[] = [
     description: "Mobile application project. Project details coming soon.",
     highlights: [],
     tags: ["React Native"],
+    link: "https://apps.apple.com/us/app/watti-order/id6758707597",
   },
   {
     id: "khedmah",
