@@ -42,4 +42,11 @@ export const projects: Project[] = [
     highlights: [],
     tags: ["React Native"],
   },
+  {
+    id: "khedmah",
+    name: "Khedmah",
+    description: "A food delivery mobile application.",
+    highlights: [],
+    tags: ["Food Delivery", "Mobile App"],
+  },
 ];
