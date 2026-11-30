@@ -43,6 +43,8 @@ export interface HighlightItem {
 
 export interface ExperienceEntry {
   role: string;
+  company: string;
+  location: string;
   period: string;
   summary: string;
   highlights: string[];

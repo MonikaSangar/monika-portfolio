@@ -1,21 +1,23 @@
 import type { ExperienceEntry } from "@/types";
 
 /*
- * Experience entries. No employer names are listed; add them here if you want
- * them shown (e.g. `company: "..."`) and extend the ExperienceEntry type.
+ * Experience entries. Dates and company details are taken from the resume.
  */
 export const experience: ExperienceEntry[] = [
   {
     role: "React Native Developer",
-    period: "3+ Years",
+    company: "Code Brew Labs",
+    location: "Chandigarh, India",
+    period: "Oct 2022 – Present",
     summary:
-      "Contributing to mobile applications and product experiences across iOS and Android.",
+      "Developing and optimizing cross-platform mobile applications for iOS and Android, working closely with product, design and QA teams.",
     highlights: [
-      "Cross-platform mobile development",
-      "API and third-party SDK integration",
-      "State management",
-      "Performance optimization",
-      "UI implementation",
+      "Cross-platform mobile development with React Native",
+      "API and third-party SDK integration to expand app functionality",
+      "State management and reliable app architecture",
+      "Performance optimization and debugging",
+      "UI implementation in collaboration with UI/UX designers",
+      "Code reviews and testing strategies for a stable, scalable codebase",
       "iOS and Android build and release workflows",
     ],
   },

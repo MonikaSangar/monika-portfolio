@@ -911,6 +911,12 @@ img {
   margin: 0;
 }
 
+.timeline-company {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: var(--color-accent-2);
+}
+
 .timeline-period {
   display: inline-flex;
   align-items: center;

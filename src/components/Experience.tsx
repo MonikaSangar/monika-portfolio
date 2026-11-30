@@ -21,7 +21,12 @@ export default function Experience() {
               <Reveal>
                 <article className="timeline-card">
                   <div className="timeline-meta">
-                    <h3 className="timeline-role">{entry.role}</h3>
+                    <div>
+                      <h3 className="timeline-role">{entry.role}</h3>
+                      <p className="timeline-company">
+                        {entry.company} · {entry.location}
+                      </p>
+                    </div>
                     <span className="timeline-period">
                       <Clock size={14} aria-hidden="true" />
                       {entry.period}
