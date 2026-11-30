@@ -48,5 +48,6 @@ export const projects: Project[] = [
     description: "A food delivery mobile application.",
     highlights: [],
     tags: ["Food Delivery", "Mobile App"],
+    link: "https://apps.apple.com/in/iphone/search?term=khedmah",
   },
 ];

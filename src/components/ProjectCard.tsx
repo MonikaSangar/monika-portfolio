@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ImageIcon } from "lucide-react";
+import { ExternalLink, ImageIcon } from "lucide-react";
 import type { Project } from "@/types";
 
 interface ProjectCardProps {
@@ -48,6 +48,18 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             </li>
           ))}
         </ul>
+
+        {project.link ? (
+          <a
+            href={project.link}
+            className="project-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View on App Store
+            <ExternalLink size={16} aria-hidden="true" />
+          </a>
+        ) : null}
       </div>
     </article>
   );

@@ -21,6 +21,8 @@ export interface Project {
   highlights: string[];
   /** Technology / category tags. */
   tags: string[];
+  /** Optional public link, e.g. the App Store page. */
+  link?: string;
   /** Optional path under /public, e.g. "/projects/cricket-guru.png". */
   screenshot?: string;
   screenshotAlt?: string;
